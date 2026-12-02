@@ -9,12 +9,12 @@ public class Solution {
 
     public double average(double t1, double t2, double t3, double t4) {
         // remove 0.0 and return your answer
-        return double (t1 + t2 + t3 + t4/4.0);
+        return  (t1 + t2 + t3 + t4/4.0);
     }
 
     public int roundAverage(double average) {
         // remove 0 and return your answer
-        return (int) (average + 0.5)
+        return (int) (average + 0.5);
     }
 
     public boolean isPassing(int roundedAverage) {
@@ -52,17 +52,18 @@ public class Solution {
    
     public double adjustDigits(double userDouble) {
         // remove 0.0 and return your answer
-        int newNum = (int)Math.round(userDouble * 100);
+        double newNum = (int)Math.round(userDouble * 100);
         int result = 0;
         int place = 1;
         for (int i = 0; i<5; i++) {
-            int digit = (newNum % 10);
+            double digit = (newNum % 10);
             newNum /= 10;
             result += ((digit + 1 ) % 10) * place;
             place *= 10;
-            return newNum /= 100;
-        return 0.0
-    
+        }
+        return newNum /= 100.0;
+    }
+
 
     public static void main(String[] args) {
         Solution s = new Solution();
